@@ -21,6 +21,7 @@ The list is maintained by [@defer-panic](https://github.com/defer-panic), educat
 - 🇬🇧🇮🇷 [@dariubs/GoBooks](https://github.com/dariubs/GoBooks) — list of Golang books
 - 🇬🇧 [@teh-cmc/go-internals](https://github.com/teh-cmc/go-internals) — a book about the internals of the Go programming language
 - 🇬🇧 [@MatthewJamesBoyle/golang-interview-prep](https://github.com/MatthewJamesBoyle/golang-interview-prep) — exercise that helps you to find bugs and security issues in Go code
+- 🇬🇧 [Mentaro Go interview questions](https://github.com/mrZedov/mentaro-interview-questions/blob/main/go/README.md) — Six questions with answers on Go interfaces, slices, channels, cancellation and concurrency.
 - 🇬🇧 [@plutov/practice-go](https://github.com/plutov/practice-go) — a collection of Go programming challenges
 - 🇬🇧 [@uber-go/guide](https://github.com/uber-go/guide) — The Uber Go Style Guide
 - 🇬🇧 [@rusnikita/trainer](https://github.com/rusinikita/trainer) — terminal app with Go challenges and learning links 

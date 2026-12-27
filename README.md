@@ -41,6 +41,7 @@ The list is maintained by [@defer-panic](https://github.com/defer-panic), educat
 
 - 🇬🇧 [@mehdihadeli/awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture) — a curated list of awesome articles, videos, and other resources to learn and practice software architecture, patterns, and principles
 - 🇬🇧 [@karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) — learn how to design systems at scale and prepare for system design interviews
+- 🇬🇧 [System Design & Project Deep-Dive Guide](https://offerwoo.com/en/blog/system-design-project-deepdive-guide-2026/) — practical guide to explaining production architecture, caching, and trade-offs in backend interviews (free, no login; by OfferWoo)
 
 
 ## Computer science
